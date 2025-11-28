@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ECO FOOD — Sustentabilidade e Tecnologia</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            background: #FFF8F3;
+            color: #222;
+            line-height: 1.6;
+        }
+        header {
+            background: #BD3838;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        header p {
+            margin: 10px 0 0 0;
+            font-size: 1.1em;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 30px 0;
+        }
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-left: 5px solid #BD3838;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 12px rgba(189, 56, 56, 0.2);
+        }
+        .card h3 {
+            color: #BD3838;
+            margin-top: 0;
+        }
+        .card ul {
+            list-style-position: inside;
+            padding: 0;
+        }
+        .card li {
+            margin: 10px 0;
+        }
+        section {
+            padding: 30px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            margin: 20px 0;
+        }
+        h2 {
+            color: #BD3838;
+            font-size: 1.8em;
+            border-bottom: 3px solid #BD3838;
+            padding-bottom: 10px;
+        }
+        footer {
+            margin-top: 40px;
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Projeto ECO FOOD</h1>
+    <p>Tecnologia e sustentabilidade unidas para combater o desperdício de alimentos.</p>
+</header>
+
+<div class="container">
+
+<section>
+    <h2>O que é o ECO FOOD?</h2>
+    <p>
+        O ECO FOOD é uma plataforma inovadora desenvolvida para reduzir o desperdício de alimentos no Brasil.
+        Conectamos supermercados, restaurantes e comércios a consumidores e instituições que buscam alimentos
+        próximos da validade, mas ainda em perfeito estado para consumo.
+    </p>
+
+    <p>
+        O projeto também apoia os Objetivos de Desenvolvimento Sustentável da ONU, contribuindo diretamente para:
+        <strong>redução do desperdício, combate à fome, consumo responsável e impacto ambiental positivo</strong>.
+    </p>
+</section>
+
+<section>
+    <h2>Como o ECO FOOD ajuda o mundo?</h2>
+    <div class="cards-grid">
+        <div class="card">
+            <h3>Redução do desperdício</h3>
+            <p>O Brasil desperdiça 27 milhões de toneladas de alimentos por ano. Nosso sistema evita que produtos próprios para consumo sejam descartados.</p>
+        </div>
+        <div class="card">
+            <h3>Inclusão social</h3>
+            <p>Instituições, ONGs e famílias de baixa renda têm acesso a alimentos por valores mais baixos ou totalmente gratuitos.</p>
+        </div>
+        <div class="card">
+            <h3>Impacto ambiental</h3>
+            <p>Ao evitar o descarte, reduzimos emissões de CO₂ e preservamos recursos naturais utilizados na cadeia produtiva.</p>
+        </div>
+        <div class="card">
+            <h3>Dados e métricas</h3>
+            <p>O sistema gera relatórios sobre CO₂ evitado, alimentos reaproveitados e número de doações.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Tecnologias do Projeto</h2>
+    <p>O ECO FOOD é construído sobre uma arquitetura moderna, segura e escalável:</p>
+
+    <div class="cards-grid">
+        <div class="card">
+            <h3>Frontend Mobile</h3>
+            <ul>
+                <li><strong>Flutter:</strong> desenvolvimento do aplicativo mobile</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Frontend Web</h3>
+            <ul>
+                <li><strong>Next.js:</strong> painel web administrativo</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Backend</h3>
+            <ul>
+                <li><strong>Node.js:</strong> API REST responsável pela lógica de negócio</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Banco de Dados</h3>
+            <ul>
+                <li><strong>MongoDB:</strong> banco de dados NoSQL escalável</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Segurança</h3>
+            <ul>
+                <li><strong>Bcrypt + JWT:</strong> criptografia e segurança</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Integrações</h3>
+            <ul>
+                <li><strong>Google Maps API:</strong> geolocalização em tempo real</li>
+            </ul>
+        </div>
+    </div>
+
+    <p>
+        A combinação dessas tecnologias permite uma plataforma robusta, rápida e totalmente integrada,
+        garantindo ótima experiência para usuários e estabelecimentos.
+    </p>
+</section>
+
+<section>
+    <h2>Por que o ECO FOOD é inovador?</h2>
+    <div class="cards-grid">
+        <div class="card">
+            <h3>Automação Inteligente</h3>
+            <p>Notificações inteligentes que conectam ofertas aos usuários em tempo real.</p>
+        </div>
+        <div class="card">
+            <h3>Geolocalização</h3>
+            <p>Localiza ofertas próximas para uma melhor experiência do usuário.</p>
+        </div>
+        <div class="card">
+            <h3>Escalabilidade</h3>
+            <p>Sistema escalável conectado a múltiplas plataformas e parceiros.</p>
+        </div>
+        <div class="card">
+            <h3>IA e Recomendações</h3>
+            <p>Planejamento de IA para recomendações sustentáveis e personalizadas.</p>
+        </div>
+        <div class="card">
+            <h3>Relatórios Detalhados</h3>
+            <p>Métricas completas de impacto e engajamento para todos os usuários.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Nosso compromisso com o futuro</h2>
+    <p>
+        O ECO FOOD é mais do que um aplicativo: é um movimento de transformação ambiental e social.
+        Acreditamos que a tecnologia pode — e deve — ser usada para construir um mundo mais justo,
+        sustentável e conectado.
+    </p>
+
+    <p><strong>A plataforma cresce continuamente, com futuras melhorias como:</strong></p>
+
+    <div class="cards-grid">
+        <div class="card">
+            <h3>Reconhecimento por IA</h3>
+            <p>Identificação automática de produtos por inteligência artificial.</p>
+        </div>
+        <div class="card">
+            <h3>Parcerias Estratégicas</h3>
+            <p>Colaborações com governos, ONGs e redes de varejo.</p>
+        </div>
+        <div class="card">
+            <h3>Infraestrutura Cloud</h3>
+            <p>Hospedagem escalável em nuvem AWS para maior confiabilidade.</p>
+        </div>
+    </div>
+</section>
+
+</div>
+
+<footer>
+    <p>© 2025 — Projeto ECO FOOD | Desenvolvido por Clara Hernandes, Endrew Machado e Júlia Oliveira</p>
+</footer>
+
+</body>
+</html>
